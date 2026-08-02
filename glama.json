@@ -1,0 +1,23 @@
+{
+  "name": "demandex-mcp",
+  "description": "MCP server for Demandex \u2014 pay-per-call e-commerce demand intelligence for AI agents: Reddit-mined, scored opportunity cards with verbatim evidence, category listings, and demand verdicts for any physical-product query. Pay per call with USDC on Base via x402.",
+  "maintainers": [
+    "jcislo"
+  ],
+  "homepage": "https://demandex.dev",
+  "repository": "https://github.com/jcislo/demandex-mcp",
+  "license": "MIT",
+  "categories": [
+    "ecommerce",
+    "research",
+    "intelligence"
+  ],
+  "tags": [
+    "mcp",
+    "demand-signals",
+    "e-commerce",
+    "x402",
+    "market-research",
+    "agents"
+  ]
+}

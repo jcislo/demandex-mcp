@@ -1,0 +1,54 @@
+{
+  "name": "demandex-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Demandex \u2014 pay-per-call e-commerce demand intelligence for AI agents: Reddit-mined, scored opportunity cards with verbatim evidence, category listings, and demand verdicts for any physical-product query. Pay per call with USDC on Base via x402.",
+  "type": "module",
+  "homepage": "https://demandex.dev",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "demandex-mcp": "build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "prepare": "npm run build",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "mcpName": "io.github.jcislo/demandex-mcp",
+  "keywords": [
+    "mcp",
+    "demandex",
+    "ecommerce",
+    "demand",
+    "reddit",
+    "opportunity",
+    "product-research",
+    "x402",
+    "base",
+    "usdc",
+    "agents"
+  ],
+  "author": "jcislo",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.0",
+    "@x402/fetch": "^2.5.0",
+    "@x402/evm": "^2.4.0",
+    "viem": "^2.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.19.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jcislo/demandex-mcp.git"
+  },
+  "bugs": "https://github.com/jcislo/demandex-mcp/issues"
+}
